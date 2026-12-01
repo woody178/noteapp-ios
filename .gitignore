@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+build/
+NoteApp.xcodeproj/
+Config/Info.plist
+*.ipa
